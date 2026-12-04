@@ -1,0 +1,6 @@
+/target/
+/grabados/
+*-vista.jpg
+*-vista-previa.jpg
+__pycache__/
+*.tmp
