@@ -31,8 +31,8 @@ Abre **Fondo El Giro** desde el menú (o `./herramientas/ventana.py`):
 - **Fondo activado:** al apagarlo se ve tu fondo de XFCE, que nunca se modifica.
 - **Aplicar al iniciar sesión.**
 
-Cada área de trabajo muestra siempre la misma parada: la 1 la vista entera, la 2
-la segunda parada, etc. Los dibujos incluidos traen 4. Con menos áreas que
+Cada área de trabajo muestra siempre la misma parada: la 1 la primera, la 2
+la segunda, etc. Todas son acercamientos: nunca se muestra el dibujo completo. Los dibujos incluidos traen 4. Con menos áreas que
 paradas, las sobrantes no salen; con más, se repiten.
 
 ## Dibujos incluidos (`svg/`)
@@ -59,8 +59,8 @@ tinta 255 255 255
 fondo 0 0 0
 duracion 450         # ms del giro
 curva 4              # frenada (0.1 a 20)
-ocupacion 1.0        # tamaño de la vista entera
-parada 0.5 0.5 1.0   # x y (0 a 1) y acercamiento (0.1 a 50)
+ocupacion 1.0        # tamaño base (zoom 1 = dibujo completo; úsalo solo como base)
+parada 0.5 0.5 1.8   # x y (0 a 1) y acercamiento (0.1 a 50)
 parada 0.3 0.2 2.6
 ```
 

@@ -43,7 +43,7 @@ def leer_ajustes(svg):
                 ajustes[clave] = valor
     for clave, (n, a, b) in RANGOS.items():
         numeros(ajustes[clave], n, a, b, f'{conf.name}: {clave}')
-    return ajustes, paradas or ['0.5 0.5 1.0', '0.25 0.25 2.5', '0.75 0.25 2.5', '0.75 0.75 2.5']
+    return ajustes, paradas or ['0.5 0.5 1.8', '0.25 0.25 2.5', '0.75 0.25 2.5', '0.75 0.75 2.5']
 
 def mascara(svg, ajustes):
     """La tinta del SVG como canal alfa: (ancho, alto, bytes)."""
